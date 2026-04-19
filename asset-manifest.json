@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/life-cycle-practice/static/css/main.f855e6bc.css",
+    "main.js": "/life-cycle-practice/static/js/main.744a74dd.js",
+    "index.html": "/life-cycle-practice/index.html",
+    "main.f855e6bc.css.map": "/life-cycle-practice/static/css/main.f855e6bc.css.map",
+    "main.744a74dd.js.map": "/life-cycle-practice/static/js/main.744a74dd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.744a74dd.js"
+  ]
+}
